@@ -1,0 +1,13 @@
+{
+  "private": true,
+  "name": "cash-error-recording-system",
+  "workspaces": ["packages/*"],
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0"
+  },
+  "scripts": {
+    "format": "prettier --write .",
+    "lint": "eslint ."
+  }
+}
